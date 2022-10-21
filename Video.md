@@ -1,6 +1,6 @@
 ### Overscan
 
-Alien's articles in Alive! diskmag:
+Alien's articles in Alive! diskmag, from 1991(!) but still relevant:
 
 * [Overscan Techniques Part 1](http://alive.atari.org/alive9/ovrscn1.php)
 * [Overscan Techniques Part 2](http://alive.atari.org/alive11/oscan2a.php) - Left and Right Overscan
@@ -10,4 +10,4 @@ Alien's articles in Alive! diskmag:
 * [Overscan Techniques Part 2e](http://alive.atari.org/alive11/oscan2e.php) - Sources
 
 Atari-forum misc topics:
-* todo, loads of these
+* ["Horizontal Scrolling on ST"](https://www.atari-forum.com/viewtopic.php?t=24855) - a mega-thread of random info and timing diagrams, from 2013
