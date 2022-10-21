@@ -3,7 +3,11 @@
 Alien's articles in Alive! diskmag:
 
 * [Overscan Techniques Part 1](http://alive.atari.org/alive9/ovrscn1.php)
-* [Overscan Techniques Part 2](http://alive.atari.org/alive11/oscan2a.php)
+* [Overscan Techniques Part 2](http://alive.atari.org/alive11/oscan2a.php) - Left and Right Overscan
+* [Overscan Techniques Part 2b](http://alive.atari.org/alive11/oscan2b.php) - Internal structure of the Shifter
+* [Overscan Techniques Part 2c](http://alive.atari.org/alive11/oscan2c.php) - Shifts of the usable screen
+* [Overscan Techniques Part 2d](http://alive.atari.org/alive11/oscan2d.php) - Stabilizer
+* [Overscan Techniques Part 2e](http://alive.atari.org/alive11/oscan2e.php) - Sources
 
 Atari-forum misc topics:
 * todo, loads of these
