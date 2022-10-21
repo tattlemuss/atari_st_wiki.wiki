@@ -2,9 +2,9 @@ Collected notes and information about Atari ST hardware (chips, behaviour etc)
 
 ## Topics
 
-* [Cycle Timings](Cycle_Timings)
+* Cycle Timings
 * [Video](Video)
-* [Audio](Audio)
+* Audio
 
 ## Chips
 
