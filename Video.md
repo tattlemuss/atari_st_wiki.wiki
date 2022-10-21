@@ -12,5 +12,5 @@ Alien's articles in Alive! diskmag, from 1991(!) but still relevant:
 Atari-forum misc topics:
 * ["Horizontal Scrolling on ST"](https://www.atari-forum.com/viewtopic.php?t=24855) - a mega-thread of random info and timing diagrams, from 2013
 * ["ST Chipset decap"](https://www.atari-forum.com/viewtopic.php?t=29658) - mega-thread with in-depth info about clock skews
-
+* ["STE shifter revisions"](https://www.atari-forum.com/viewtopic.php?p=438461) - discussion about oddities on the STE shifter and its different versions
 
