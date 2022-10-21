@@ -2,15 +2,15 @@ Collected notes and information about Atari ST hardware (chips, behaviour etc)
 
 ## Topics
 
-* [Cycle Timings](Cycle Timings)
+* [Cycle Timings](Cycle_Timings)
 * [Video](Video)
 * [Audio](Audio)
 
 ## Chips
 
-* [MC68000](MC68000 CPU)
+* [MC68000 CPU](MC68000)
 * [GLUE](Glue)
-* [SHIFTER](Shifter)
-* [MMU](MMU - Memory Management Unit)
+* [Shifter](Shifter)
+* [MMU Memory Management Unit](MMU)
 
 
