@@ -13,4 +13,4 @@ Atari-forum misc topics:
 * ["Horizontal Scrolling on ST"](https://www.atari-forum.com/viewtopic.php?t=24855) - a mega-thread of random info and timing diagrams, from 2013
 * ["ST Chipset decap"](https://www.atari-forum.com/viewtopic.php?t=29658) - mega-thread with in-depth info about clock skews
 * ["STE shifter revisions"](https://www.atari-forum.com/viewtopic.php?p=438461) - discussion about oddities on the STE shifter and its different versions
-* ["[The SECRET VIDEO MODE in an ST: 400 lines in COLOR (and with 72 Hz)!"](https://www.atari-forum.com/viewtopic.php?t=34108) - Christian Zietz describing newly discovered modes, for STFs only
+* ["The SECRET VIDEO MODE in an ST: 400 lines in COLOR (and with 72 Hz)!"](https://www.atari-forum.com/viewtopic.php?t=34108) - Christian Zietz describing newly discovered modes, for STFs only
