@@ -15,3 +15,4 @@ Atari-forum misc topics:
 * ["STE shifter revisions"](https://www.atari-forum.com/viewtopic.php?p=438461) - discussion about oddities on the STE shifter and its different versions
 * ["The SECRET VIDEO MODE in an ST: 400 lines in COLOR (and with 72 Hz)!"](https://www.atari-forum.com/viewtopic.php?t=34108) - Christian Zietz describing newly discovered modes, for STFs only
 * ["Boosting STFM: 16MHz bus, 64MHz Shifter"](https://exxosforum.co.uk/forum/viewtopic.php?f=18&t=283&sid=631a658d5d5242f2622a32ddb7acd6b4) and ["Atari ST new video modes"](https://blog.troed.se/projects/atari-st-new-video-modes/) - Troed's findings on new video modes by bus boosting
+* ["open bottom border possible in 60hz?"](https://www.atari-forum.com/viewtopic.php?t=42151)"] - NTSC experiments
