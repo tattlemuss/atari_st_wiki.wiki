@@ -12,6 +12,8 @@ Alien's articles in Alive! diskmag, from 1991(!) but still relevant:
 Atari-forum misc topics:
 * ["Horizontal Scrolling on ST"](https://www.atari-forum.com/viewtopic.php?t=24855) - a mega-thread of random info and timing diagrams, from 2013
 * ["ST Chipset decap"](https://www.atari-forum.com/viewtopic.php?t=29658) - mega-thread with in-depth info about clock skews
+* ["Sync-tricks/fullscreen discussion"](https://www.atari-forum.com/viewtopic.php?t=29578) - more stuff to digest
+* ["Wakeup modes"](https://www.atari-forum.com/viewtopic.php?p=69958#p69958) - early wakestate discussion
 * ["STE shifter revisions"](https://www.atari-forum.com/viewtopic.php?p=438461) - discussion about oddities on the STE shifter and its different versions
 * ["The SECRET VIDEO MODE in an ST: 400 lines in COLOR (and with 72 Hz)!"](https://www.atari-forum.com/viewtopic.php?t=34108) - Christian Zietz describing newly discovered modes, for STFs only
 * ["Boosting STFM: 16MHz bus, 64MHz Shifter"](https://exxosforum.co.uk/forum/viewtopic.php?f=18&t=283&sid=631a658d5d5242f2622a32ddb7acd6b4) and ["Atari ST new video modes"](https://blog.troed.se/projects/atari-st-new-video-modes/) - Troed's findings on new video modes by bus boosting
