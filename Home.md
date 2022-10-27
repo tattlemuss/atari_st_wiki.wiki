@@ -4,7 +4,7 @@ Collected notes and information about Atari ST hardware (chips, behaviour etc)
 
 * Cycle Timings
 * [Video](Video)
-* Audio
+* Audio(Audio)
 
 ## Chips
 
