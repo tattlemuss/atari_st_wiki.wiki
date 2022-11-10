@@ -11,6 +11,7 @@ Alien's articles in Alive! diskmag, from 1991(!) but still relevant:
 
 Atari-forum misc topics, sorted by thread creation date:
 * ["Wakeup modes"](https://www.atari-forum.com/viewtopic.php?p=69958#p69958) - early wakestate discussion
+* [68000 clock cycles table](https://www.atari-forum.com/viewtopic.php?t=9527) - Sync scrolling discussion
 * ["Horizontal Scrolling on ST"](https://www.atari-forum.com/viewtopic.php?t=24855) - a mega-thread of random info and timing diagrams, from 2013
 * ["ST Chipset decap"](https://www.atari-forum.com/viewtopic.php?t=29658) - mega-thread with in-depth info about clock skews
 * ["Sync-tricks/fullscreen discussion"](https://www.atari-forum.com/viewtopic.php?t=29578) - more stuff to digest
