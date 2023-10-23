@@ -20,4 +20,4 @@ Atari-forum misc topics, sorted by thread creation date:
 * ["STE shifter revisions"](https://www.atari-forum.com/viewtopic.php?p=438461) - discussion about oddities on the STE shifter and its different versions
 * ["open bottom border possible in 60hz?"](https://www.atari-forum.com/viewtopic.php?t=42151) - NTSC experiments
 * [Mono overscan screen dimensions](https://www.atari-forum.com/viewtopic.php?t=42301)
-* [Steve's Notes](StevesVideoNotes)
+* [Steve's Video Notes](StevesVideoNotes)
