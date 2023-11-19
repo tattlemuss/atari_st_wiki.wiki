@@ -20,4 +20,6 @@ Atari-forum misc topics, sorted by thread creation date:
 * ["STE shifter revisions"](https://www.atari-forum.com/viewtopic.php?p=438461) - discussion about oddities on the STE shifter and its different versions
 * ["open bottom border possible in 60hz?"](https://www.atari-forum.com/viewtopic.php?t=42151) - NTSC experiments
 * [Mono overscan screen dimensions](https://www.atari-forum.com/viewtopic.php?t=42301)
+* [The overscan modification by the Overscan Team (what a name) explained and source code (in the same folder)](https://github.com/ggnkua/Atari_ST_Sources/blob/master/ASM/Overscan%20Team/ovenglis.txt)
+* [czietz's video mode desktop extender](https://github.com/ggnkua/Atari_ST_Sources/tree/master/ASM/NEWLINE/newrez)
 * [Steve's Video Notes](StevesVideoNotes)
