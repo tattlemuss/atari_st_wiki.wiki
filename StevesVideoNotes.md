@@ -10,7 +10,7 @@
 |$FFFF824)| Shifter | Palette / Colour info |
 |$FFFF8260| Shifter & GLUE | Resolution (for shifter), 70Hz mode (for GLUE) |
 
-[https://www.atari-wiki.com/index.php?title=ST_STE_Scanlines]
+[atari wiki ST/STE Scanlines](https://www.atari-wiki.com/index.php?title=ST_STE_Scanlines)
 
 Notes from Troed about wakestates:
 
